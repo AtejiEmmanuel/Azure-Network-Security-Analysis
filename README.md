@@ -152,4 +152,4 @@ The **Clarke-Wilson Security Model** is proposed for the Azure environment, prio
 
 ## References
 
-Key references include Microsoft Azure documentation, NIST Cybersecurity Framework, Cloud Security Alliance, and peer-reviewed journals. Full references are available in the attached report document.
+Key references include Microsoft Azure documentation, NIST Cybersecurity Framework, Cloud Security Alliance, and peer-reviewed journals. Full references are available in the attached [report document](https://github.com/AtejiEmmanuel/Azure-Network-Security-Analysis/blob/main/microsoft-azure-paas-security-report.docx).
